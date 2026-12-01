@@ -1,0 +1,13 @@
+[workspace]
+members = ["crates/*"]
+resolver = "3"
+
+[workspace.package]
+edition = "2024"
+license = "MIT"
+publish = false
+repository = "https://github.com/roman-16/aoc-2026"
+rust-version = "1.100"
+
+[profile.release.package.solutions]
+codegen-units = 1

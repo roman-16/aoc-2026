@@ -1,0 +1,27 @@
+[package]
+name = "solutions"
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+
+[lints.clippy]
+cast_possible_truncation = "allow"
+cast_possible_wrap = "allow"
+cast_precision_loss = "allow"
+cast_sign_loss = "allow"
+dbg_macro = "deny"
+missing_panics_doc = "allow"
+mod_module_files = "deny"
+must_use_candidate = "allow"
+nursery = { level = "deny", priority = -1 }
+pedantic = { level = "deny", priority = -1 }
+print_stderr = "deny"
+print_stdout = "deny"
+
+[lints.rust]
+unsafe_code = "forbid"
+
+[dev-dependencies]
+indoc = "2.0.8"

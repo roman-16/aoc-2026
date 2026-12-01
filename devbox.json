@@ -1,0 +1,16 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jetify-com/devbox/0.22.0/.schema/devbox.schema.json",
+  "packages": {
+    "actionlint": "latest",
+    "bacon": "latest",
+    "dprint": "latest",
+    "just": "latest",
+    "rustup": "latest",
+    "typos": "latest"
+  },
+  "shell": {
+    "init_hook": [
+      "if [ -f .env ]; then set -a; . ./.env; set +a; fi"
+    ]
+  }
+}

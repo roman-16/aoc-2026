@@ -1,0 +1,42 @@
+name: CI
+
+concurrency:
+  cancel-in-progress: true
+  group: ${{ github.workflow }}-${{ github.ref }}
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    name: Lint and test
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Install devbox
+        uses: jetify-com/devbox-install-action@05e954310554b6122a26b4880d69937f61b1eb2e # v0.16.0
+        with:
+          enable-cache: true
+      - name: Cache Rust toolchain, crates and build output
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          key: rust-${{ runner.os }}-${{ hashFiles('devbox.lock', 'Cargo.lock', 'rust-toolchain.toml') }}
+          path: |
+            .devbox/virtenv/rustup
+            ~/.cargo/git
+            ~/.cargo/registry
+            target
+          restore-keys: rust-${{ runner.os }}-
+      - name: Lint
+        run: |
+          devbox run just lint
+          git diff --exit-code
+      - name: Test
+        run: devbox run just test

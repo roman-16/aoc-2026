@@ -1,0 +1,31 @@
+pub struct Day {
+    pub number: u8,
+    pub part1: fn(&str) -> String,
+    pub part2: Option<fn(&str) -> String>,
+    pub title: &'static str,
+}
+
+macro_rules! days {
+    (@part2 $module:ident) => {
+        None
+    };
+    (@part2 $module:ident $part2:ident) => {
+        Some(|input| $module::$part2(input).to_string())
+    };
+    ($($number:literal => $module:ident { part1 $(, $part2:ident)? }),* $(,)?) => {
+        $(pub mod $module;)*
+
+        pub const ALL: &[Day] = &[$(Day {
+            number: $number,
+            part1: |input| $module::part1(input).to_string(),
+            part2: days!(@part2 $module $($part2)?),
+            title: $module::TITLE,
+        }),*];
+    };
+}
+
+days! {}
+
+pub fn find(number: u8) -> Option<&'static Day> {
+    ALL.iter().find(|day| day.number == number)
+}
