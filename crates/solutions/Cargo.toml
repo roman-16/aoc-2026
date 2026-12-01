@@ -25,3 +25,6 @@ unsafe_code = "forbid"
 
 [dev-dependencies]
 indoc = "2.0.8"
+
+[dependencies]
+itertools = "0.15.0"

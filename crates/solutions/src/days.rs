@@ -24,7 +24,9 @@ macro_rules! days {
     };
 }
 
-days! {}
+days! {
+    1 => day01 { part1, part2 },
+}
 
 pub fn find(number: u8) -> Option<&'static Day> {
     ALL.iter().find(|day| day.number == number)
