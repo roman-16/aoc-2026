@@ -6,11 +6,12 @@ Solutions to [Advent of Code 2026](https://adventofcode.com/2026) in Rust.
 
 <!-- progress -->
 
-| Day | Puzzle                                            | Part 1  | Part 2  |
-| --: | :------------------------------------------------ | :------ | :------ |
-|   1 | [Dusty Shed](https://adventofcode.com/2026/day/1) | ★ 31 µs | ★ 31 µs |
+| Day | Puzzle                                                      | Part 1   | Part 2   |
+| --: | :---------------------------------------------------------- | :------- | :------- |
+|   1 | [Dusty Shed](https://adventofcode.com/2026/day/1)           | ★ 31 µs  | ★ 31 µs  |
+|   2 | [Fulminating Farmland](https://adventofcode.com/2026/day/2) | ★ 746 ns | ★ 2.8 µs |
 
-**Total 63 µs** on 13th Gen Intel(R) Core(TM) i5-13600KF.
+**Total 66 µs** on 13th Gen Intel(R) Core(TM) i5-13600KF.
 
 <!-- /progress -->
 
