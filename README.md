@@ -9,9 +9,10 @@ Solutions to [Advent of Code 2026](https://adventofcode.com/2026) in Rust.
 | Day | Puzzle                                                      | Part 1   | Part 2   |
 | --: | :---------------------------------------------------------- | :------- | :------- |
 |   1 | [Dusty Shed](https://adventofcode.com/2026/day/1)           | ★ 31 µs  | ★ 31 µs  |
-|   2 | [Fulminating Farmland](https://adventofcode.com/2026/day/2) | ★ 746 ns | ★ 2.8 µs |
+|   2 | [Fulminating Farmland](https://adventofcode.com/2026/day/2) | ★ 748 ns | ★ 2.9 µs |
+|   3 | [Foggy Forest](https://adventofcode.com/2026/day/3)         | ★ 138 µs | ★ 3.7 ms |
 
-**Total 66 µs** on 13th Gen Intel(R) Core(TM) i5-13600KF.
+**Total 3.9 ms** on 13th Gen Intel(R) Core(TM) i5-13600KF.
 
 <!-- /progress -->
 
