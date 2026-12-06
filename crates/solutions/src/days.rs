@@ -30,6 +30,7 @@ days! {
     3 => day03 { part1, part2 },
     4 => day04 { part1, part2 },
     5 => day05 { part1, part2 },
+    6 => day06 { part1, part2 },
 }
 
 pub fn find(number: u8) -> Option<&'static Day> {
