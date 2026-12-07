@@ -8,14 +8,15 @@ Solutions to [Advent of Code 2026](https://adventofcode.com/2026) in Rust.
 
 | Day | Puzzle                                                      | Part 1   | Part 2   |
 | --: | :---------------------------------------------------------- | :------- | :------- |
-|   1 | [Dusty Shed](https://adventofcode.com/2026/day/1)           | ★ 32 µs  | ★ 32 µs  |
+|   1 | [Dusty Shed](https://adventofcode.com/2026/day/1)           | ★ 37 µs  | ★ 37 µs  |
 |   2 | [Fulminating Farmland](https://adventofcode.com/2026/day/2) | ★ 748 ns | ★ 2.9 µs |
-|   3 | [Foggy Forest](https://adventofcode.com/2026/day/3)         | ★ 135 µs | ★ 3.7 ms |
-|   4 | [Perilous Pier](https://adventofcode.com/2026/day/4)        | ★ 135 µs | ★ 114 µs |
-|   5 | [Rhythmic Factory](https://adventofcode.com/2026/day/5)     | ★ 22 µs  | ★ 1.7 ms |
-|   6 | [Obscured Airfield](https://adventofcode.com/2026/day/6)    | ★ 614 µs | ★ 616 µs |
+|   3 | [Foggy Forest](https://adventofcode.com/2026/day/3)         | ★ 145 µs | ★ 3.7 ms |
+|   4 | [Perilous Pier](https://adventofcode.com/2026/day/4)        | ★ 135 µs | ★ 112 µs |
+|   5 | [Rhythmic Factory](https://adventofcode.com/2026/day/5)     | ★ 24 µs  | ★ 1.7 ms |
+|   6 | [Obscured Airfield](https://adventofcode.com/2026/day/6)    | ★ 646 µs | ★ 648 µs |
+|   7 | [Lava Flows](https://adventofcode.com/2026/day/7)           | ★ 314 µs | ★ 312 µs |
 
-**Total 7.1 ms** on 13th Gen Intel(R) Core(TM) i5-13600KF.
+**Total 7.9 ms** on 13th Gen Intel(R) Core(TM) i5-13600KF.
 
 <!-- /progress -->
 
