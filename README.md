@@ -9,15 +9,16 @@ Solutions to [Advent of Code 2026](https://adventofcode.com/2026) in Rust.
 | Day | Puzzle                                                      | Part 1   | Part 2   |
 | --: | :---------------------------------------------------------- | :------- | :------- |
 |   1 | [Dusty Shed](https://adventofcode.com/2026/day/1)           | ★ 37 µs  | ★ 37 µs  |
-|   2 | [Fulminating Farmland](https://adventofcode.com/2026/day/2) | ★ 749 ns | ★ 2.9 µs |
-|   3 | [Foggy Forest](https://adventofcode.com/2026/day/3)         | ★ 144 µs | ★ 3.7 ms |
-|   4 | [Perilous Pier](https://adventofcode.com/2026/day/4)        | ★ 135 µs | ★ 113 µs |
-|   5 | [Rhythmic Factory](https://adventofcode.com/2026/day/5)     | ★ 25 µs  | ★ 1.8 ms |
-|   6 | [Obscured Airfield](https://adventofcode.com/2026/day/6)    | ★ 649 µs | ★ 652 µs |
-|   7 | [Lava Flows](https://adventofcode.com/2026/day/7)           | ★ 312 µs | ★ 311 µs |
-|   8 | [Word Pass](https://adventofcode.com/2026/day/8)            | ★ 306 ns | ★ 1.0 µs |
+|   2 | [Fulminating Farmland](https://adventofcode.com/2026/day/2) | ★ 746 ns | ★ 2.8 µs |
+|   3 | [Foggy Forest](https://adventofcode.com/2026/day/3)         | ★ 138 µs | ★ 3.8 ms |
+|   4 | [Perilous Pier](https://adventofcode.com/2026/day/4)        | ★ 135 µs | ★ 124 µs |
+|   5 | [Rhythmic Factory](https://adventofcode.com/2026/day/5)     | ★ 24 µs  | ★ 1.7 ms |
+|   6 | [Obscured Airfield](https://adventofcode.com/2026/day/6)    | ★ 649 µs | ★ 651 µs |
+|   7 | [Lava Flows](https://adventofcode.com/2026/day/7)           | ★ 310 µs | ★ 307 µs |
+|   8 | [Word Pass](https://adventofcode.com/2026/day/8)            | ★ 307 ns | ★ 1.0 µs |
+|   9 | [Peaceful Parlor](https://adventofcode.com/2026/day/9)      | ★ 709 µs | ★ 1.1 ms |
 
-**Total 7.9 ms** on 13th Gen Intel(R) Core(TM) i5-13600KF.
+**Total 9.8 ms** on 13th Gen Intel(R) Core(TM) i5-13600KF.
 
 <!-- /progress -->
 
