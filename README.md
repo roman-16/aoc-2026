@@ -9,17 +9,18 @@ Solutions to [Advent of Code 2026](https://adventofcode.com/2026) in Rust.
 | Day | Puzzle                                                      | Part 1   | Part 2   |
 | --: | :---------------------------------------------------------- | :------- | :------- |
 |   1 | [Dusty Shed](https://adventofcode.com/2026/day/1)           | ★ 37 µs  | ★ 37 µs  |
-|   2 | [Fulminating Farmland](https://adventofcode.com/2026/day/2) | ★ 748 ns | ★ 2.9 µs |
-|   3 | [Foggy Forest](https://adventofcode.com/2026/day/3)         | ★ 136 µs | ★ 3.7 ms |
-|   4 | [Perilous Pier](https://adventofcode.com/2026/day/4)        | ★ 133 µs | ★ 113 µs |
-|   5 | [Rhythmic Factory](https://adventofcode.com/2026/day/5)     | ★ 24 µs  | ★ 1.8 ms |
-|   6 | [Obscured Airfield](https://adventofcode.com/2026/day/6)    | ★ 646 µs | ★ 650 µs |
-|   7 | [Lava Flows](https://adventofcode.com/2026/day/7)           | ★ 306 µs | ★ 305 µs |
-|   8 | [Word Pass](https://adventofcode.com/2026/day/8)            | ★ 308 ns | ★ 1.0 µs |
-|   9 | [Peaceful Parlor](https://adventofcode.com/2026/day/9)      | ★ 729 µs | ★ 1.1 ms |
-|  10 | [Icy Expanse](https://adventofcode.com/2026/day/10)         | ★ 359 µs | ★ 38 ms  |
+|   2 | [Fulminating Farmland](https://adventofcode.com/2026/day/2) | ★ 750 ns | ★ 2.8 µs |
+|   3 | [Foggy Forest](https://adventofcode.com/2026/day/3)         | ★ 135 µs | ★ 4.1 ms |
+|   4 | [Perilous Pier](https://adventofcode.com/2026/day/4)        | ★ 211 µs | ★ 157 µs |
+|   5 | [Rhythmic Factory](https://adventofcode.com/2026/day/5)     | ★ 25 µs  | ★ 2.0 ms |
+|   6 | [Obscured Airfield](https://adventofcode.com/2026/day/6)    | ★ 663 µs | ★ 662 µs |
+|   7 | [Lava Flows](https://adventofcode.com/2026/day/7)           | ★ 325 µs | ★ 310 µs |
+|   8 | [Word Pass](https://adventofcode.com/2026/day/8)            | ★ 316 ns | ★ 1.0 µs |
+|   9 | [Peaceful Parlor](https://adventofcode.com/2026/day/9)      | ★ 741 µs | ★ 1.1 ms |
+|  10 | [Icy Expanse](https://adventofcode.com/2026/day/10)         | ★ 360 µs | ★ 44 ms  |
+|  11 | [Sprawling Warehouse](https://adventofcode.com/2026/day/11) | ★ 15 µs  | ★ 8.9 ms |
 
-**Total 48 ms** on 13th Gen Intel(R) Core(TM) i5-13600KF.
+**Total 64 ms** on 13th Gen Intel(R) Core(TM) i5-13600KF.
 
 <!-- /progress -->
 
