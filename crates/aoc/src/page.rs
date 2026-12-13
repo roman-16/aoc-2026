@@ -52,7 +52,7 @@ pub fn verdict(html: &str) -> Verdict {
     let text = between(html, "<article>", "</article>").map_or_else(String::new, plain_text);
     let wait = between(&text, "wait ", " before trying again").map(short_wait);
 
-    if text.contains("That's the right answer") {
+    if text.contains("That's the right answer") || text.contains("You've finished every puzzle") {
         Verdict::Right
     } else if text.contains("That's not the right answer") {
         let hint = if text.contains("too high") {
@@ -172,6 +172,10 @@ mod tests {
 
         assert!(matches!(
             reply("That's the right answer! You are one gold star closer."),
+            Verdict::Right
+        ));
+        assert!(matches!(
+            reply("Congratulations! You've finished every puzzle in Advent of Code 2026!"),
             Verdict::Right
         ));
         assert!(matches!(

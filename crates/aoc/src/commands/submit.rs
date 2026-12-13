@@ -3,7 +3,6 @@ use std::process::ExitCode;
 use anyhow::{Result, bail};
 
 use crate::{
-    calendar::LAST_DAY,
     client::{Client, NO_SESSION},
     commands,
     page::{self, Hint, Verdict},
@@ -12,19 +11,19 @@ use crate::{
     style::{BAD, GOOD, STAR},
 };
 
+const FREE_STAR_CLAIM: &str = "done";
+
 pub fn submit(day: u8, part: Part, client: &Client, store: &Store) -> Result<ExitCode> {
     let solution = commands::started(day)?;
+    if !client.has_session() {
+        bail!(NO_SESSION);
+    }
     let Some(solve_part) = (match part {
         Part::One => Some(solution.part1),
         Part::Two => solution.part2,
     }) else {
-        bail!(
-            "part 2 of day {LAST_DAY} is free once all other stars are in - collect it on the site"
-        );
+        return collect_free_star(day, client, store);
     };
-    if !client.has_session() {
-        bail!(NO_SESSION);
-    }
 
     let mut answers = store.answers()?;
     let input = commands::input(day, client, store, &mut answers)?;
@@ -110,6 +109,54 @@ pub fn submit(day: u8, part: Part, client: &Client, store: &Store) -> Result<Exi
                 }
             });
         }
+        Verdict::SignedOut => bail!(NO_SESSION),
+        Verdict::Unknown(text) => bail!("AoC replied: {text}"),
+    };
+    store.save_answers(&answers)?;
+    Ok(outcome)
+}
+
+fn collect_free_star(day: u8, client: &Client, store: &Store) -> Result<ExitCode> {
+    let mut answers = store.answers()?;
+    let record = answers.day(day);
+    if !record.star(Part::One) {
+        bail!("solve part 1 first - nothing sent");
+    }
+    if record.complete {
+        anstream::println!("{GOOD}✓{GOOD:#} Already collected - nothing sent.");
+        return Ok(ExitCode::SUCCESS);
+    }
+
+    let outcome = match page::verdict(&client.submit(day, Part::Two, FREE_STAR_CLAIM)?) {
+        Verdict::Right => {
+            let record = answers.day_mut(day);
+            record.complete = true;
+            let stars = stars(record);
+            anstream::println!(
+                "{STAR}★{STAR:#} Free star collected. Day {day}: {STAR}{stars}{STAR:#}"
+            );
+            ExitCode::SUCCESS
+        }
+        Verdict::TooSoon { wait } => {
+            anstream::println!(
+                "{BAD}✗{BAD:#} Sent too soon after the last answer.{}",
+                next_try(wait)
+            );
+            ExitCode::FAILURE
+        }
+        Verdict::AlreadySolved => {
+            commands::refresh(day, client, store, &mut answers)?;
+            return Ok(if answers.day(day).complete {
+                anstream::println!("{GOOD}✓{GOOD:#} AoC had already given the free star.");
+                ExitCode::SUCCESS
+            } else {
+                anstream::println!(
+                    "{BAD}✗{BAD:#} AoC says this part is already solved, but its page doesn't show the free star."
+                );
+                ExitCode::FAILURE
+            });
+        }
+        Verdict::Wrong { .. } => bail!("AoC didn't accept the free-star claim"),
         Verdict::SignedOut => bail!(NO_SESSION),
         Verdict::Unknown(text) => bail!("AoC replied: {text}"),
     };

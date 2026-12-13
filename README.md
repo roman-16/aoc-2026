@@ -6,21 +6,22 @@ Solutions to [Advent of Code 2026](https://adventofcode.com/2026) in Rust.
 
 <!-- progress -->
 
-| Day | Puzzle                                                      | Part 1   | Part 2   |
-| --: | :---------------------------------------------------------- | :------- | :------- |
-|   1 | [Dusty Shed](https://adventofcode.com/2026/day/1)           | ★ 37 µs  | ★ 37 µs  |
-|   2 | [Fulminating Farmland](https://adventofcode.com/2026/day/2) | ★ 750 ns | ★ 2.8 µs |
-|   3 | [Foggy Forest](https://adventofcode.com/2026/day/3)         | ★ 135 µs | ★ 4.1 ms |
-|   4 | [Perilous Pier](https://adventofcode.com/2026/day/4)        | ★ 211 µs | ★ 157 µs |
-|   5 | [Rhythmic Factory](https://adventofcode.com/2026/day/5)     | ★ 25 µs  | ★ 2.0 ms |
-|   6 | [Obscured Airfield](https://adventofcode.com/2026/day/6)    | ★ 663 µs | ★ 662 µs |
-|   7 | [Lava Flows](https://adventofcode.com/2026/day/7)           | ★ 325 µs | ★ 310 µs |
-|   8 | [Word Pass](https://adventofcode.com/2026/day/8)            | ★ 316 ns | ★ 1.0 µs |
-|   9 | [Peaceful Parlor](https://adventofcode.com/2026/day/9)      | ★ 741 µs | ★ 1.1 ms |
-|  10 | [Icy Expanse](https://adventofcode.com/2026/day/10)         | ★ 360 µs | ★ 44 ms  |
-|  11 | [Sprawling Warehouse](https://adventofcode.com/2026/day/11) | ★ 15 µs  | ★ 8.9 ms |
+| Day | Puzzle                                                        | Part 1   | Part 2   |
+| --: | :------------------------------------------------------------ | :------- | :------- |
+|   1 | [Dusty Shed](https://adventofcode.com/2026/day/1)             | ★ 37 µs  | ★ 37 µs  |
+|   2 | [Fulminating Farmland](https://adventofcode.com/2026/day/2)   | ★ 735 ns | ★ 3.0 µs |
+|   3 | [Foggy Forest](https://adventofcode.com/2026/day/3)           | ★ 135 µs | ★ 3.8 ms |
+|   4 | [Perilous Pier](https://adventofcode.com/2026/day/4)          | ★ 133 µs | ★ 124 µs |
+|   5 | [Rhythmic Factory](https://adventofcode.com/2026/day/5)       | ★ 24 µs  | ★ 1.8 ms |
+|   6 | [Obscured Airfield](https://adventofcode.com/2026/day/6)      | ★ 647 µs | ★ 649 µs |
+|   7 | [Lava Flows](https://adventofcode.com/2026/day/7)             | ★ 311 µs | ★ 310 µs |
+|   8 | [Word Pass](https://adventofcode.com/2026/day/8)              | ★ 305 ns | ★ 1.0 µs |
+|   9 | [Peaceful Parlor](https://adventofcode.com/2026/day/9)        | ★ 711 µs | ★ 1.1 ms |
+|  10 | [Icy Expanse](https://adventofcode.com/2026/day/10)           | ★ 352 µs | ★ 37 ms  |
+|  11 | [Sprawling Warehouse](https://adventofcode.com/2026/day/11)   | ★ 7.5 µs | ★ 8.2 ms |
+|  12 | [Unfathomable Workshop](https://adventofcode.com/2026/day/12) | ★ 30 ms  | ★        |
 
-**Total 64 ms** on 13th Gen Intel(R) Core(TM) i5-13600KF.
+**Total 85 ms** on 13th Gen Intel(R) Core(TM) i5-13600KF.
 
 <!-- /progress -->
 
